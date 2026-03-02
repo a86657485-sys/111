@@ -1,11 +1,59 @@
-<div align="center">
+# 超市数据管理角色扮演 (Supermarket Data Role-Play)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+这是一个基于教材第16课《数据管理与编码》设计的教育类Web应用。学生可以通过扮演超市负责人、顾客和市场调研员三个角色，体验数据管理与编码（条形码）在现实生活中的应用。
 
-  <h1>Built with AI Studio</h2>
+## 🌟 核心功能
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+### 1. 角色扮演
+用户可以选择三个不同的角色进行体验：
+*   **🛒 顾客 (Customer)**：
+    *   **新功能**：体验“有编码”与“无编码”两种购物模式。
+    *   **有编码模式**：扫描条形码，瞬间获取价格、产地、有效期等信息，结账迅速。
+    *   **无编码模式**：需人工查询价格（模拟延时），结账过程缓慢。
+    *   **游戏化体验**：浏览货架，查看商品详情，生成购物小票。
+*   **📦 超市负责人 (Manager)**：
+    *   **仪表盘**：实时监控销售总额、库存预警。
+    *   **库存管理**：查看详细的商品列表（包含品牌、库存、货架量），进行补货操作。
+    *   **效率监控**：对比不同模式下的运营效率。
+*   **📊 市场调研员 (Researcher)**：
+    *   **数据可视化**：通过图表分析销售量与库存量的关系。
+    *   **销售占比**：查看不同类别商品的销售占比。
+    *   **原始数据**：访问底层数据库，查看商品的详细属性（进价、利润等）。
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+### 2. 教育意义
+*   **编码的重要性**：通过对比“扫描”与“人工查询”的效率差异，直观展示条形码（数据编码）在现代商业中的核心作用。
+*   **数据关联**：展示唯一的商品ID（条形码）如何关联名称、价格、库存等多个数据维度。
+*   **多品牌管理**：同一类商品（如矿泉水）可以有多个品牌，通过编码进行区分。
 
-</div>
+## 🛠️ 技术栈
+*   **前端框架**: React 18
+*   **构建工具**: Vite
+*   **语言**: TypeScript
+*   **样式**: Tailwind CSS
+*   **图标**: Lucide React
+*   **动画**: Motion (Framer Motion)
+*   **图表**: Recharts
+
+## 🚀 如何运行
+
+1.  克隆项目到本地：
+    ```bash
+    git clone <repository-url>
+    ```
+2.  安装依赖：
+    ```bash
+    npm install
+    ```
+3.  启动开发服务器：
+    ```bash
+    npm run dev
+    ```
+4.  在浏览器中打开显示的地址（通常是 `http://localhost:3000`）。
+
+## 📂 项目结构
+*   `src/components`: 包含各个角色的视图组件 (`CustomerView`, `ManagerDashboard`, `ResearcherView`) 和角色选择界面 (`RoleSelection`)。
+*   `src/context`: `SupermarketContext` 管理全局状态（商品数据、购物车、模式设置）。
+*   `src/types.ts`: 定义 TypeScript 类型接口。
+
+---
+*本项目专为信息技术课程教学设计。*
